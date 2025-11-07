@@ -1,0 +1,21 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 60px 0 0 40px;
+    background: #e32d40;
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 100px;
+    color: #152b3c;
+}
+
+main {
+    margin: 160px 0 0 60px;
+}
