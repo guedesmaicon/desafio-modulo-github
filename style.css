@@ -19,3 +19,17 @@ h1 {
 main {
     margin: 160px 0 0 60px;
 }
+
+div {
+    width: 500px;
+    height: 200px;
+    background: #e32d40;
+}
+
+.boxh1 {
+    padding: 50px;
+    font-weight: 400;
+    font-size: 100px;
+    line-height: 60px;
+    color: aliceblue;
+}
